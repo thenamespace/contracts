@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-pragma solidity ^0.8.24;
+pragma solidity ^0.8.28;
 
 import {MintContext, MINT_CONTEXT} from "./Types.sol";
 import "@openzeppelin/contracts/utils/cryptography/ECDSA.sol";
