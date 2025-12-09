@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-pragma solidity ^0.8.24;
+pragma solidity ^0.8.28;
 
 interface IRegistryEmitter {
     function emitNodeTransfer(bytes32 node, bytes32 parentNode, address from, address to) external;

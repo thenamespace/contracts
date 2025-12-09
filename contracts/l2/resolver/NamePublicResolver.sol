@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-pragma solidity ^0.8.24;
+pragma solidity ^0.8.28;
 
 import {AddrResolver} from "./profiles/AddrResolver.sol";
 import {ContentHashResolver} from "./profiles/ContentHashResolver.sol";
